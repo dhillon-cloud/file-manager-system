@@ -1,0 +1,16 @@
+# Build output
+file_manager
+*.exe
+*.o
+*.out
+
+# Python
+__pycache__/
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary file left behind by an interrupted copy
+*.fm_part
